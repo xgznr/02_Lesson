@@ -1,0 +1,15 @@
+def month_to_season(month_number):
+    if month_number in [1, 2,12]:
+        return "Зима"
+    elif month_number in [3, 4, 5]:
+        return "Весна"
+    elif month_number in [6, 7, 8]:
+        return "Лето"
+    elif month_number in [9, 10, 11]:
+        return "Осень"
+    else:
+        return "Введите корректный номер месяца"
+    
+user_input = int(input("Введите номер месяца: "))
+result = month_to_season(user_input)
+print(f"Сезон: {result}")
